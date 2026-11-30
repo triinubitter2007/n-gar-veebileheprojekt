@@ -245,7 +245,7 @@
 
 4. [University of Tartu – Support services for international students](https://ut.ee/en/support-services)
 
-# Triinu 
+# Triinu -
 
 ## 6. Enesehinnang ja enesekriitika 
 
