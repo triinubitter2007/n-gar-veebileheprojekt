@@ -24,8 +24,8 @@ function kuvaSoovitused() {
         eluviis: '<li><a href="eluviis.html">Füsioloogilised ja elustiili tegurid (uni, liikumine)</a></li>',
         raha: '<li><a href="rahalised-mured.html">Finantsilised ja elulised mured</a></li>',
         sotsiaalne: '<li><a href="sotsiaalne-kohanemine.html">Sotsiaalne kohanemine ja keskkonnamuutused</a></li>',
-        enesehinnang: '<li><a href="enesehinnang.html">Enesehinnang ja kognitiivsed mustrid</a></li>',
-        abi: '<li><a href="abi-teadlikkus.html">Abi kättesaadavus ja teadlikkus</a></li>'
+        enesehinnang: '<li><a href="enesekriitika.html">Enesehinnang ja kognitiivsed mustrid</a></li>',
+        abi: '<li><a href="abijakattesaadavus.html">Abi kättesaadavus ja teadlikkus</a></li>'
     };
 // See on soovituste sõnastik ehk võtme-väärtuse paaridega tabel. Vasakul on märkeruudu value ja paremal sellele vastav HTML-link, mis ekraanile kuvatakse.
     let vastusHTML = "<p><strong>Sulle võiksid abiks olla need teemad:</strong></p><ul>";
