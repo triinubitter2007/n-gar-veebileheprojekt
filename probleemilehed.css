@@ -108,3 +108,10 @@
                 padding: 12px 20px 20px;
             }
         }
+        /* Tagasinupu asukoht kategooria lehtedel */
+        .tagasi-nupp {
+            position: absolute;
+            top: 35px;
+            left: 45px;
+
+        }
