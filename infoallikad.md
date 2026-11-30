@@ -244,3 +244,33 @@
 3. [University of Tartu – Buddy Programme](https://ut.ee/en/content/buddy-programme)
 
 4. [University of Tartu – Support services for international students](https://ut.ee/en/support-services)
+
+# 6. Enesehinnang ja enesekriitika - Triinu Bitter
+
+### 6.1 Mis on enesekriitika
+1. https://fashionhub-et.decorexpro.com/psihologiya/samokritika-chto-eto-kak-proyavlyaetsya-i-kak-izbavitsya/
+
+2. https://ut.ee/et/sisu/enesehinnang
+
+3.https://psychcentral.com/health/common-patterns-of-low-self-esteem
+
+### 6.2 Kuidas enesekriitikat märgata?
+1. https://www.arengulugu.ee/post/kuidas-enesekriitika-m%C3%B5jutab-minu-elu
+
+2. https://fashionhub-et.decorexpro.com/psihologiya/samokritika-chto-eto-kak-proyavlyaetsya-i-kak-izbavitsya/
+
+### 6.3 Kuidas enda suhtes tasakaalukam olla?
+1. https://belong.ee/artikkel/enesekriitika-kuidas-sisemine-kriitik-toole-panna/
+
+2. https://tervis.postimees.ee/7900615/ma-olen-rove-kole-paks-mottetu-ja-teisi-enesekriitilisi-torkeid-mis-enesesobralikkuse-vastu-valja-vahetada
+
+3. https://anneliistali.com/eneseareng/enesekaastunne/
+
+
+### 6.4 Kust abi ja lisainfot leida?
+
+1. https://www.mottetreening.ee/helinablogi/kuidas-loobuda-enesekriitikast-ja-oppida-ennast-armastama/
+
+2. https://peaasi.ee/abi-kontaktid/
+
+### 7.
