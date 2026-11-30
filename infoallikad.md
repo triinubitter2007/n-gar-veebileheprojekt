@@ -302,6 +302,6 @@
 
 1. https://peaasi.ee/millal-poorduda-abi-saama/
 
-2. ttps://ut.ee/et/sisu/psuhholoogiline-noustamine
+2. https://ut.ee/et/sisu/psuhholoogiline-noustamine
 
 3. https://ut.ee/et/noustamiskeskus
