@@ -31,4 +31,4 @@ Kasutatud allikad on koondatud faili [infoallikad.md](infoallikad.md)
 ## Lingid 
 
 - [Githubi repositoorium](https://github.com/triinubitter2007/n-gar-veebileheprojekt)
-- Avaldatud veebileht: link lisatakse pärast üleslaadimist. 
+- [Avaldatud veebileht](https://kodu.ut.ee/~kristho/nagar/index.html)
