@@ -4,7 +4,7 @@
 
 Nägar on Tartu Ülikooli õppeaine „Sissejuhatus erialasse” raames loodud veebileht, mis tutvustab tudengite seas levinud probleeme ning pakub selgitusi, praktilisi nõuandeid ja teavet abivõimaluste kohta.
 
-Veebilehel on seitse teemavaldkona, mille alateemadega saab lähemalt tutvuda. Lisaks on veebilehel teemade otsingufunktsioon ja avalehel on lühike interaktiivne test.
+Veebilehel on seitse teemavaldkonda, mille alateemadega saab lähemalt tutvuda. Lisaks on veebilehel teemade otsingufunktsioon ja avalehel on lühike interaktiivne test.
 
 ## Meeskond ja tööjaotus
 
