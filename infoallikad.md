@@ -245,7 +245,9 @@
 
 4. [University of Tartu – Support services for international students](https://ut.ee/en/support-services)
 
-# 6. Enesehinnang ja enesekriitika - Triinu Bitter
+# Triinu 
+
+## 6. Enesehinnang ja enesekriitika 
 
 ### 6.1 Mis on enesekriitika
 1. https://fashionhub-et.decorexpro.com/psihologiya/samokritika-chto-eto-kak-proyavlyaetsya-i-kak-izbavitsya/
@@ -273,7 +275,7 @@
 
 2. https://peaasi.ee/abi-kontaktid/
 
-### 7. Abi kättesaadavus ja teadlikkus - Triinu Bitter
+## 7. Abi kättesaadavus ja teadlikkus 
 
 ### 7.1 Mida tähendab abi kättesaadavus?
 
