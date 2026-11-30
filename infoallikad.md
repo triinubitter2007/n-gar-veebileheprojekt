@@ -273,4 +273,35 @@
 
 2. https://peaasi.ee/abi-kontaktid/
 
-### 7.
+### 7. Abi kättesaadavus ja teadlikkus - Triinu Bitter
+
+### 7.1 Mida tähendab abi kättesaadavus?
+
+1. https://www.psychologytoday.com/us/blog/turning-straw-gold/201106/how-ask-help
+
+2. https://health.clevelandclinic.org/how-to-ask-for-help
+
+3. https://www.psychologytoday.com/us/blog/changepower/202306/how-to-ask-for-help-so-you-get-what-you-need
+
+
+### 7.2 Miks võib abi küsimine olla raske?
+
+1. https://teek.ee/teemad/44-sotsiaaltoeoe/2310-miks-on-nii-raske-abi-kuesida
+
+2. https://news.stanford.edu/stories/2022/09/asking-help-hard-people-want-help-realize
+
+3. https://www.psychologytoday.com/us/blog/emotional-mastery/201904/what-makes-it-so-hard-ask-help
+
+### 7.3 Kuidas valida esimene samm?
+
+1. https://mindfulspark.org/2024/10/30/the-power-of-asking-for-help-a-practical-guide-to-support-and-connection/
+
+2. https://selgitatud.com/kuidas-abi-kusida/
+
+### 7.4 Kust abi ja usaldusväärset infot leida?
+
+1. https://peaasi.ee/millal-poorduda-abi-saama/
+
+2. ttps://ut.ee/et/sisu/psuhholoogiline-noustamine
+
+3. https://ut.ee/et/noustamiskeskus
